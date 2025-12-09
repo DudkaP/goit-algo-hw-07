@@ -17,6 +17,7 @@
 
 ## Структура файлів
 
+```
 goit-algo-hw-07/
 │
 ├── task_1.py
@@ -25,6 +26,7 @@ goit-algo-hw-07/
 ├── task_4.py
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
@@ -82,6 +84,7 @@ python task_1.py
 
 Приклад:
 
+```
 10
 ├── 5
 │ ├── 3
@@ -89,6 +92,7 @@ python task_1.py
 └── 20
 ├── 15
 └── 30
+```
 
 ---
 
